@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "getagenticschema-mcp"
+version = "1.0.0"
+description = "Open-source MCP bridge for the GetAgenticSchema read-only Product Spec & Price Index API"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Nick Fulton", email = "codfulton@gmail.com" }]
+dependencies = [
+    "mcp>=2.0",
+    "httpx>=0.28",
+    "pydantic>=2.10",
+]
+
+[project.scripts]
+getagenticschema-mcp = "getagenticschema_mcp.server:main"
+
+[project.urls]
+Homepage = "https://getagenticschema.com"
+Repository = "https://github.com/FultonGeo/getagenticschema-mcp"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.9",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/getagenticschema_mcp"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
