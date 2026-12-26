@@ -3,11 +3,19 @@
   "name": "com.getagenticschema/product-spec-index",
   "title": "GetAgenticSchema Product Spec Index",
   "description": "Search verified product specs, compatibility, and lowest in-stock retail prices across stores.",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "websiteUrl": "https://getagenticschema.com",
   "repository": {
     "url": "https://github.com/FultonGeo/getagenticschema-mcp",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://getagenticschema.com/static/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
